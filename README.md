@@ -1,2 +1,2 @@
-# DevOps-Agentic-Solutions
-Repo for AI Hands-On
+# Agentic-Solutions
+A repository for hands-on AI-driven DevOps solutions and practical implementations.

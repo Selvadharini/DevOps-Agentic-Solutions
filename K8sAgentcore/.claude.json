@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "K8S-MCP": {
+      "type": "http",
+      "url": "https://bedrock-agentcore.{region}.amazonaws.com/runtimes/{url-encoded-arn}/invocations?qualifier=DEFAULT",
+      "headers": {
+        "Authorization": "Bearer {token}",
+        "MCP-Session-Id": "K8S-MCP"
+      }
+    }
+  }
+}
